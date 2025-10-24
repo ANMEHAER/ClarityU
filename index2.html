@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClarityU Navigation Bar</title>
+    <!-- Font Awesome for the icons (menu, dropdown, checkmarks) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style2.css" />
+</head>
+
+<body>
+    <!-- navbar-html -->
+    <nav class="navbar">
+        <div class="container">
+            <!-- 1. Logo Placeholder -->
+            <div class="logo">
+                <!-- Placeholder for logo image/SVG -->
+                <span class="logo-text"><img src="images/company-Logo.png" /> ClarityU</span>
+            </div>
+
+            <!-- 2. Main Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#">Why Perspective</a></li>
+                <li><a href="#">Templates</a></li>
+                <li><a href="#">Pricing</a></li>
+
+                <!-- Dropdown for Resources - Arrow added -->
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">
+                        Resources
+                        <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#dummy-resource-1">Blog</a>
+                        <a href="#dummy-resource-2">Guides</a>
+                        <a href="#dummy-resource-3">Support</a>
+                    </div>
+                </li>
+
+                <!-- Dropdown for About us with Notification Badge - Arrow and badge repositioned -->
+                <li class="dropdown">
+                    <a href="#" class="nav-link dropdown-toggle notification-container">
+                        About us
+                        <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+                        <span class="notification-badge">7</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="#dummy-about-1">Team</a>
+                        <a href="#dummy-about-2">Careers</a>
+                        <a href="#dummy-about-3">Contact</a>
+                    </div>
+                </li>
+            </ul>
+
+            <!-- 3. Action Buttons -->
+            <div class="nav-actions">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-primary">Try for free</button>
+            </div>
+
+            <!-- 4. Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!--hero-section-html -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <h1 class="hero-title">
+                Create high-converting <br />
+                funnels in just 60 minutes
+            </h1>
+            <p class="hero-subtitle">
+                Generate a steady flow of customers or talents with lightning-fast and
+                easy-to-build Perspective Funnels. No design or programming skills
+                required.
+            </p>
+
+            <div class="hero-actions">
+                <!-- Start My Free 14-day Trial Button -->
+                <button class="btn btn-trial">Start my free 14-day trial</button>
+
+                <!-- Join the Crash Course Button -->
+                <button class="btn btn-course">
+                    <i class="fa-solid fa-circle-play"></i>
+                    Join the Crash Course
+                </button>
+            </div>
+            <div class="hero-checklist">
+                <div class="checklist-item">
+                    <img src="images/greentick.svg" alt="tick" />
+                    <span>Cancel anytime</span>
+                </div>
+                <div class="checklist-item">
+                    <img src="images/greentick.svg" alt="tick" />
+                    <span>Access to all content</span>
+                </div>
+                <div class="checklist-item">
+                    <img src="images/greentick.svg" alt="tick" />
+                    <span>Expert support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- videoSplit-section-html -->
+    <section class="videoSplit-section" id="videoSplit-section">
+
+        <div class="videoSplit-main-container">
+
+            <!-- VIDEO SECTION -->
+            <div class="videoSplit-video-section">
+                <div class="videoSplit-video-wrapper">
+                    <div class="videoSplit-aspect-ratio-box">
+
+                        <!-- Thumbnail -->
+                        <div class="videoSplit-video-placeholder">
+                            <div class="videoSplit-play-button" aria-label="Play Video"></div>
+                            <p class="videoSplit-placeholder-text">Click to watch the video</p>
+                        </div>
+
+                        <!-- Player -->
+                        <div class="videoSplit-video-player"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLOR SPLIT SECTIONS -->
+            <div class="videoSplit-color-sections">
+                <div class="videoSplit-color-section videoSplit-left-color">
+                    <div class="videoSplit-section-content"></div>
+                </div>
+
+                <div class="videoSplit-color-section videoSplit-right-color">
+                    <div class="videoSplit-section-content"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- brands-section-html -->
+    <section class="brands-section">
+        <div class="brands-container">
+            <h2>Used daily by more than 5,000 small and large businesses.</h2>
+
+            <div class="brand-slider">
+                <div class="brand-track">
+                    <!-- Repeat each logo twice for seamless loop -->
+                    <div class="brand"><img src="images/img1.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img2.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img3.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img4.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img5.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img6.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img7.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img8.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img9.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img10.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img11.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img12.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img13.png" alt="brand" /></div>
+
+                    <!-- duplicate for infinite loop -->
+                    <div class="brand"><img src="images/img1.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img2.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img3.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img4.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img5.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img6.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img7.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img8.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img9.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img10.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img11.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img12.png" alt="brand" /></div>
+                    <div class="brand"><img src="images/img13.png" alt="brand" /></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 Funnel-Section-html -->
+    <section class="funnel-section">
+        <div class="main-container">
+            <!-- Header -->
+            <div class="header-section">
+                <h1 class="main-heading">
+                    Create your first funnel in 60 minutes. Headache-free.
+                </h1>
+            </div>
+
+            <!-- Content Row -->
+            <div id="content-row" class="content-row">
+                <!-- Left Column -->
+                <div id="tabs-column" class="tabs-column">
+                    <div id="feature-list" class="feature-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div id="image-column" class="image-column">
+                    <div class="image-card">
+                        <img src="images/Div [feature-tabs-video].png"
+                            alt="Mockup of a dashboard showing funnel creation steps and a mobile preview."
+                            onerror="this.src='https://placehold.co/662x372/f0f0f0/666?text=Image+Placeholder';" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- funnel-tools-section-html  -->
+    <section class="funnel-tools-section">
+        <div class="tools-container">
+            <!-- Header -->
+            <div class="tools-header">
+                <h1 class="tools-heading">
+                    Integrate your favorite tools and share your funnel with the world.
+                </h1>
+            </div>
+
+            <!-- Content Row -->
+            <div class="tools-content-row">
+                <!-- LEFT: Image -->
+                <div class="tools-image-column">
+                    <div class="tools-image-card">
+                        <img src="images/74f8e48b8ae1395f4e20c5a290da9d50d3825807.png"
+                            alt="Mockup showing funnel tools integration."
+                            onerror="this.src='https://placehold.co/662x372/f0f0f0/666?text=Image+Placeholder';" />
+                    </div>
+                </div>
+
+                <!-- RIGHT: Feature List -->
+                <div class="tools-features-column">
+                    <div id="tools-feature-list" class="tools-feature-list">
+                        <!-- JS injects content -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔹 Audience-Section-HTML -->
+    <section class="audience-section">
+        <div class="audience-container">
+            <!-- Header -->
+            <div class="audience-header">
+                <h1 class="audience-heading">
+                    Analyze your target audience and achieve records and result.
+                </h1>
+            </div>
+
+            <!-- Content Row -->
+            <div id="audience-content-row" class="audience-content-row">
+                <!-- LEFT Column -->
+                <div id="audience-tabs-column" class="audience-tabs-column">
+                    <div id="audience-feature-list" class="audience-feature-list">
+                        <!-- JS will populate this -->
+                    </div>
+                </div>
+
+                <!-- RIGHT Column -->
+                <div id="audience-image-column" class="audience-image-column">
+                    <div class="audience-image-card">
+                        <img src="images/104bea78748fc88d8c2a0b0861a26dda5a31ed2c.png"
+                            alt="Analytics dashboard showing customer insights"
+                            onerror="this.src='https://placehold.co/662x372/f0f0f0/666?text=Image+Placeholder';" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- wrapper-secton-html  -->
+    <section class="wrapper">
+        <h2 class="intro-heading">
+            With Perspective, our customers make the impossible possible.
+        </h2>
+
+        <!-- Slider -->
+        <div class="slider-container">
+            <div class="slider-arrow left-arrow">
+                <span class="arrow-symbol left"></span>
+            </div>
+
+            <div class="slide-track" id="slideTrack">
+                <!-- Slide 1 -->
+                <div class="slide-item">
+                    <div class="story-box">
+                        <div class="story-content">
+                            <img src="images/convaix.png" alt="" class="brand-logo" />
+                            <p class="story-quote">
+                                Generated over 900 applications in 10 weeks and over 120 new
+                                hires.
+                            </p>
+                            <p class="story-author">Phillip Weber, CEO</p>
+                        </div>
+                        <div class="story-image">
+                            <img src="images/d2508fb6bf27302d2d7ab251f1a3560d8d721bb9.png" alt="Customer story image" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="slide-item">
+                    <div class="story-box">
+                        <div class="story-content">
+                            <img src="https://dummyimage.com/240x32/000/fff&text=Brand+2" alt="Brand 2 Logo"
+                                class="brand-logo" />
+                            <p class="story-quote">
+                                “The results speak for themselves — seamless integration and
+                                fantastic support all the way through.”
+                            </p>
+                            <p class="story-author">
+                                — Amit Patel, Operations Director at CloudReach
+                            </p>
+                        </div>
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=600"
+                                alt="Customer story image" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="slide-item">
+                    <div class="story-box">
+                        <div class="story-content">
+                            <img src="https://dummyimage.com/240x32/000/fff&text=Brand+3" alt="Brand 3 Logo"
+                                class="brand-logo" />
+                            <p class="story-quote">
+                                “Our customer satisfaction rates have improved by 40% — an
+                                incredible improvement in a short time!”
+                            </p>
+                            <p class="story-author">
+                                — Emma Lee, Product Manager at NextWave
+                            </p>
+                        </div>
+                        <div class="story-image">
+                            <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=600"
+                                alt="Customer story image" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-arrow right-arrow">
+                <span class="arrow-symbol right"></span>
+            </div>
+        </div>
+
+        <!-- Footer / Reviews -->
+        <div class="reviews-section">
+            <p class="reviews-text">The top rated Conversion Optimization Tool</p>
+            <div class="reviews-list">
+                <div class="review-item">
+                    <img src="images/4eddd6c5d02d48847cef5256218b725b13ff537e.png" alt="G2 Logo" />
+                </div>
+                <div class="review-item">
+                    <img src="images/cbbdd340fb12fe8684a3c0248ccf9bbfeaaad567.png" alt="Capterra Logo" />
+                </div>
+                <div class="review-item">
+                    <img src="images/3c9307803d6798c533b04b3af6040318f09c4bca.png" alt="Trustpilot Logo" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- learn-wrapper-html  -->
+    <div class="learn-wrapper">
+        <h1 class="learn-heading">
+            Learn easily and free. Take your online marketing into your own hands.
+        </h1>
+
+        <div class="learn-grid">
+            <div class="learn-card learn-card-1">
+                <div class="learn-card-content">
+                    <h2 class="learn-card-title">Perspective Community</h2>
+                    <p class="learn-card-subtitle">
+                        Where marketers and recruiters exchange insights on a daily basis
+                    </p>
+                    <a href="#" class="learn-card-link">
+                        <span><img src="images/Vector (17).svg" alt="" /></span>
+                        Learn more
+                    </a>
+                </div>
+                <div class="learn-card-image">
+                    <img src="images/card-img-1.png" alt="Mockup of the community interface" />
+                </div>
+            </div>
+
+            <div class="learn-card learn-card-2">
+                <div class="learn-card-content">
+                    <h2 class="learn-card-title">Mobile Funnel Crash Course</h2>
+                    <p class="learn-card-subtitle">
+                        The popular 60-minute mobile funnel crash course, moderated live
+                    </p>
+                    <a href="#" class="learn-card-link">
+                        <span><img src="images/Vector (17).svg" alt="" /></span>
+                        Learn more</a>
+                </div>
+                <div class="learn-card-image">
+                    <img src="images/card-img-2.png" alt="Mockup of the crash course webinar video" />
+                </div>
+            </div>
+
+            <div class="learn-card learn-card-3">
+                <div class="learn-card-3-inner">
+                    <div class="learn-card-text">
+                        <h2 class="learn-card-title">Mobile Funnel Marketing Academy</h2>
+                        <p class="learn-card-subtitle">
+                            Our Head of Content, Leni, guides you through your first
+                            successful funnel
+                        </p>
+                        <a href="#" class="learn-card-link">
+                            <span><img src="images/Vector (17).svg" alt="" /></span>
+                            Learn more</a>
+                    </div>
+                    <div class="learn-card-image">
+                        <img src="images/card-img-3.png" alt="Mockup of the mobile app interface" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ✅ Unique Marketing html -->
+    <section class="marketing-section-wrapper" id="marketing-section">
+
+        <div class="marketing-container-1276">
+
+            <div class="marketing-background-layer">
+                <div class="marketing-bg-half marketing-bg-left"></div>
+                <div class="marketing-bg-half marketing-bg-right"></div>
+            </div>
+
+            <div class="marketing-content-card">
+                <h1 class="marketing-headline">
+                    Start advertising more effectively in the mobile age.
+                </h1>
+
+                <div class="marketing-feature-list">
+                    <p class="marketing-feature-item">
+                        <span class="marketing-check-icon">
+                            <img src="images/tick-icon.svg">
+                        </span>
+                        Cancel anytime
+                    </p>
+                    <p class="marketing-feature-item">
+                        <span class="marketing-check-icon">
+                            <img src="images/tick-icon.svg">
+                        </span>
+                        Access to all content
+                    </p>
+                    <p class="marketing-feature-item">
+                        <span class="marketing-check-icon">
+                            <img src="images/tick-icon.svg">
+                        </span>
+                        Expert support
+                    </p>
+                </div>
+
+                <a href="#" class="marketing-cta-button">
+                    Start my free 14-day trial
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer-section-html  -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo-container">
+                    <img src="images/Original.png" alt="ClarityU Logo and Text" class="footer-logo-combined" />
+                </div>
+                <p>
+                    Make your data invisible by generating unlimited Identities. The
+                    next-level in privacy protection for online and travel.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><img src="images/U.png" alt="YouTube" /></a>
+                    <a href="#" class="social-icon"><img src="images/in.png" alt="LinkedIn" /></a>
+                    <a href="#" class="social-icon"><img src="images/x.png" alt="X" /></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="section-title">Company</h3>
+                <ul class="section-list">
+                    <li><a href="#">Why ClarityU?</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="section-title">Solutions</h3>
+                <ul class="section-list">
+                    <li><a href="#">Personal information removal</a></li>
+                    <li><a href="#">Cloaking alias profiles</a></li>
+                    <li><a href="#">Digital footprint erasure</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3 class="section-title">Legal</h3>
+                <ul class="section-list">
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy / GDPR</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy;ClarityU 2024. All rights reserved</p>
+        </div>
+    </footer>
+
+    <!-- Simple JavaScript for mobile menu toggling -->
+    <script>
+        document.getElementById("menuToggle").onclick = function () {
+            const navLinks = document.getElementById("navLinks");
+            const menuIcon = this.querySelector("i");
+
+            navLinks.classList.toggle("active");
+
+            // Change icon
+            if (navLinks.classList.contains("active")) {
+                menuIcon.classList.remove("fa-bars");
+                menuIcon.classList.add("fa-xmark");
+            } else {
+                menuIcon.classList.remove("fa-xmark");
+                menuIcon.classList.add("fa-bars");
+            }
+        };
+
+          const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+        
+        //---------funnel-section-js-----------
+        const features = [
+            {
+                title: "Fast editing",
+                id: "fast-editing",
+                details:
+                    "Create stunning mobile funnels quickly and easily. Now you can build in minutes, not hours.",
+            },
+            {
+                title: "Proven templates",
+                id: "proven-templates",
+                details:
+                    "Choose from tested templates that convert better and are fully customizable.",
+            },
+            {
+                title: "Unique design",
+                id: "unique-design",
+                details:
+                    "Give your brand a fresh, professional look with tailor-made designs.",
+            },
+            {
+                title: "Personalized approach",
+                id: "personalized-approach",
+                details:
+                    "Leverage personalization tools to connect better with your audience.",
+            },
+        ];
+
+        const featureList = document.getElementById("feature-list");
+
+        // Render feature list
+        function renderFeatures() {
+            featureList.innerHTML = features
+                .map(
+                    (feature, index) => `
+    <div class="feature-item-container ${index === 0 ? "active" : ""
+                        }" data-id="${feature.id}">
+      <div class="vertical-line"></div>
+      <div class="feature-content-wrapper">
+        <h3 class="feature-title">${feature.title}</h3>
+        <p class="detail-content">${feature.details}</p>
+      </div>
+    </div>
+  `
+                )
+                .join("");
+
+            // Add click events
+            document.querySelectorAll(".feature-item-container").forEach((item) => {
+                item.addEventListener("click", () =>
+                    activateFeature(item.dataset.id)
+                );
+            });
+        }
+
+        // Handle activation
+        function activateFeature(id) {
+            document.querySelectorAll(".feature-item-container").forEach((item) => {
+                if (item.dataset.id === id) {
+                    item.classList.add("active");
+                } else {
+                    item.classList.remove("active");
+                }
+            });
+        }
+
+        // Init
+        renderFeatures();
+
+        //------------funnel-tools-section js
+        const toolsFeatures = [
+            {
+                title: "Beautiful on a devices",
+                id: "tools-beautiful",
+                details:
+                    "Your funnels are optimized for both smartphones and desktop. A complete automation.",
+            },
+            {
+                title: "Smart integrations",
+                id: "tools-integrations",
+                details:
+                    "Easily connect your favorite tools and services for seamless automation.",
+            },
+            {
+                title: "Own your domain",
+                id: "tools-domain",
+                details:
+                    "Customize and publish your funnels under your own domain for a professional brand experience.",
+            },
+            {
+                title: "GDPR compliance",
+                id: "tools-gdpr",
+                details:
+                    "Stay compliant with international privacy standards and protect your customer data.",
+            },
+        ];
+
+        const toolsFeatureList = document.getElementById("tools-feature-list");
+
+        function renderToolsFeatures() {
+            toolsFeatureList.innerHTML = toolsFeatures
+                .map(
+                    (feature, index) => `
+            <div class="tools-feature-item ${index === 0 ? "active" : ""
+                        }" data-id="${feature.id}">
+              <div class="tools-vertical-line"></div>
+              <div class="tools-feature-text">
+                <h3 class="tools-feature-title">${feature.title}</h3>
+                <p class="tools-feature-detail">${feature.details}</p>
+              </div>
+            </div>
+          `
+                )
+                .join("");
+
+            document.querySelectorAll(".tools-feature-item").forEach((item) => {
+                item.addEventListener("click", () =>
+                    activateToolsFeature(item.dataset.id)
+                );
+            });
+        }
+
+        function activateToolsFeature(id) {
+            document.querySelectorAll(".tools-feature-item").forEach((item) => {
+                if (item.dataset.id === id) item.classList.add("active");
+                else item.classList.remove("active");
+            });
+        }
+
+        renderToolsFeatures();
+
+        // ---------- Audience Section JS ----------
+        const audienceFeatures = [
+            {
+                title: "For all channels",
+                id: "for-all-channels",
+                details:
+                    "Share your campaigns across social platforms—Instagram, Facebook, LinkedIn, or email—in a few clicks.",
+            },
+            {
+                title: "Performance analytics",
+                id: "performance-analytics",
+                details:
+                    "Track engagement and measure your funnel’s success with integrated A/B testing and analytics.",
+            },
+            {
+                title: "Actionable insights",
+                id: "actionable-insights",
+                details:
+                    "Understand your audience behavior with detailed metrics that help you make better marketing decisions.",
+            },
+            {
+                title: "High-converting leads",
+                id: "high-converting-leads",
+                details:
+                    "Optimize your funnel to capture quality leads and increase your conversion rate with smarter targeting.",
+            },
+        ];
+
+        const audienceFeatureList = document.getElementById(
+            "audience-feature-list"
+        );
+
+        // Render Feature List
+        function renderAudienceFeatures() {
+            audienceFeatureList.innerHTML = audienceFeatures
+                .map(
+                    (feature, index) => `
+      <div class="audience-feature-item ${index === 0 ? "active" : ""
+                        }" data-id="${feature.id}">
+        <div class="audience-line"></div>
+        <div class="audience-feature-content">
+          <h3 class="audience-feature-title">${feature.title}</h3>
+          <p class="audience-detail">${feature.details}</p>
+        </div>
+      </div>
+    `
+                )
+                .join("");
+
+            // Add click events
+            document.querySelectorAll(".audience-feature-item").forEach((item) => {
+                item.addEventListener("click", () =>
+                    activateAudienceFeature(item.dataset.id)
+                );
+            });
+        }
+
+        // Activate Selected Feature
+        function activateAudienceFeature(id) {
+            document.querySelectorAll(".audience-feature-item").forEach((item) => {
+                if (item.dataset.id === id) {
+                    item.classList.add("active");
+                } else {
+                    item.classList.remove("active");
+                }
+            });
+        }
+
+        // Init
+        renderAudienceFeatures();
+
+        const slideTrack = document.getElementById("slideTrack");
+        const slides = document.querySelectorAll(".slide-item");
+        const prevBtn = document.querySelector(".left-arrow");
+        const nextBtn = document.querySelector(".right-arrow");
+
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            const slideWidth = slides[0].clientWidth;
+            slideTrack.scrollTo({
+                left: slideWidth * index,
+                behavior: "smooth",
+            });
+        }
+
+        nextBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex + 1) % slides.length;
+            showSlide(currentIndex);
+        });
+
+        prevBtn.addEventListener("click", () => {
+            currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+            showSlide(currentIndex);
+        });
+
+        // Footer-section-js
+        document.addEventListener("DOMContentLoaded", () => {
+            const sectionTitles = document.querySelectorAll(
+                ".footer-section .section-title"
+            );
+
+            const handleAccordion = (title) => {
+                const sectionList = title.nextElementSibling;
+                const isActive = title.classList.contains("active");
+
+                document
+                    .querySelectorAll(".footer-section .section-title.active")
+                    .forEach((otherTitle) => {
+                        if (otherTitle !== title) {
+                            otherTitle.classList.remove("active");
+                            otherTitle.nextElementSibling.classList.remove("active");
+                            otherTitle.nextElementSibling.style.maxHeight = "0px";
+                        }
+                    });
+
+                if (isActive) {
+                    title.classList.remove("active");
+                    sectionList.classList.remove("active");
+                    sectionList.style.maxHeight = "0px";
+                } else {
+                    title.classList.add("active");
+                    sectionList.classList.add("active");
+                    sectionList.style.maxHeight = sectionList.scrollHeight + "px";
+                }
+            };
+
+            sectionTitles.forEach((title) => {
+                title.addEventListener("click", () => {
+                    if (window.innerWidth <= 768) {
+                        handleAccordion(title);
+                    }
+                });
+            });
+
+            const handleResize = () => {
+                const isMobile = window.innerWidth <= 768;
+                sectionTitles.forEach((title) => {
+                    const sectionList = title.nextElementSibling;
+                    if (!isMobile) {
+                        title.classList.remove("active");
+                        sectionList.classList.remove("active");
+                        sectionList.style.maxHeight = "";
+                    } else {
+                        if (!title.classList.contains("active")) {
+                            sectionList.style.maxHeight = "0px";
+                        } else {
+                            sectionList.style.maxHeight = sectionList.scrollHeight + "px";
+                        }
+                    }
+                });
+            };
+
+            window.addEventListener("resize", handleResize);
+            handleResize();
+        });
+
+        // videoSplit-section-js-----------
+        document.addEventListener('DOMContentLoaded', () => {
+            const videoPlaceholder = document.querySelector('.videoSplit-video-placeholder');
+            const videoPlayer = document.querySelector('.videoSplit-video-player');
+
+            const YOUTUBE_VIDEO_ID = 'dQw4w9WgXcQ';
+
+            function playVideo() {
+                const iframe = document.createElement('iframe');
+                iframe.setAttribute('src', `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0&modestbranding=1`);
+                iframe.setAttribute('frameborder', '0');
+                iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+                iframe.setAttribute('allowfullscreen', '');
+                iframe.style.width = '100%';
+                iframe.style.height = '100%';
+
+                videoPlayer.innerHTML = '';
+                videoPlayer.appendChild(iframe);
+
+                videoPlaceholder.style.opacity = '0';
+                setTimeout(() => {
+                    videoPlaceholder.style.display = 'none';
+                    videoPlayer.classList.add('active');
+                }, 300);
+            }
+
+            videoPlaceholder.addEventListener('click', playVideo);
+        });
+
+    </script>
+</body>
+
+</html>
